@@ -1,0 +1,2 @@
+# minezada
+Server de Minecraft
